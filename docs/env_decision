@@ -1,0 +1,15 @@
+Name                            NumberOfCores NumberOfLogicalProcessors
+----                            ------------- -------------------------
+Intel(R) Core(TM) Ultra 9 275HX            24                        24
+Name
+----
+NVIDIA GeForce RTX 5060 Laptop GPU
+Intel(R) Graphics
+
+
+PS C:\Users\LEGION> Get-PSDrive C | Select-Object Used,Free
+
+        Used         Free
+        ----         ----
+270308855808 159188918272
+------------- -------------------------------------- -------------------------------------- -------------------------------------- -------------------------------------- -------------------------
